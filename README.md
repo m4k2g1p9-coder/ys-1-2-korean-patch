@@ -4,6 +4,12 @@ Steam **Ys I & II Chronicles+** 영문판 비공식 한글패치입니다. 게�
 
 **[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/download/v1.2/Ys-I-II-Korean-Patch-v1.2.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/tag/v1.2)
 
+![Ys I 타이틀 화면(메뉴 그림은 원문 영어)](images/ys1_title.jpg)
+![Ys I 대사 화면](images/ys1_dialog1.jpg)
+![Ys I 대사 화면](images/ys1_dialog2.jpg)
+![Ys II 게임 모드 선택](images/ys2_mode.jpg)
+![Ys II 대사 화면](images/ys2_dialog.jpg)
+
 ## 설치와 제거
 
 1. 게임과 런처를 종료하고 ZIP을 새 폴더에 모두 풉니다.
