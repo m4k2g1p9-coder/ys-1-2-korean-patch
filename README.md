@@ -2,7 +2,7 @@
 
 Steam **Ys I & II Chronicles+** 영문판 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역과 한글 글꼴을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/download/v1.2/Ys-I-II-Korean-Patch-v1.2.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/tag/v1.2)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/download/v1.3/Ys-I-II-Korean-Patch-v1.3.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/tag/v1.3)
 
 ![Ys I 타이틀 화면(메뉴 그림은 원문 영어)](images/ys1_title.jpg)
 ![Ys I 대사 화면](images/ys1_dialog1.jpg)
@@ -18,7 +18,15 @@ Steam **Ys I & II Chronicles+** 영문판 비공식 한글패치입니다. 게�
 
 ## 참고
 
-Ys I과 Ys II는 따로 설치·제거합니다(Ys I 한글패치 설치.bat / Ys II 한글패치 설치.bat). 오프닝·릴리아 동영상 속 자막은 번역하지 않았습니다.
+Ys I과 Ys II는 따로 설치·제거합니다(Ys I 한글패치 설치.bat / Ys II 한글패치 설치.bat).
+
+### 동영상 한글 자막 (v1.3)
+
+Ys I 오프닝·로다 나무, Ys II 오프닝·릴리아 장면의 영문 자막을 한글로 바꿉니다. 배포 파일에는 동영상이 들어 있지 않고, 설치할 때 내 PC의 원본 동영상에 한글 자막 데이터를 적용해 새로 만듭니다.
+
+- 무료 프로그램 **ffmpeg**가 필요합니다. PATH에 있으면 자동으로 찾고, 없으면 `ffmpeg.exe`를 패치의 `tools` 폴더에 넣거나 `winget install Gyan.FFmpeg`로 설치한 뒤 설치 .bat을 다시 실행하세요.
+- ffmpeg가 없어도 게임 텍스트 한글패치는 설치되고, 동영상만 영문 그대로 남습니다.
+- 릴리아 장면은 배경이 계속 움직여 영문 자리를 깨끗이 지울 수 없어서 한글 자막 뒤에 반투명 띠를 깔았습니다.
 
 ## 알림
 
