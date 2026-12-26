@@ -2,9 +2,17 @@
 
 Steam **Ys I & II Chronicles+** 영문판 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역과 한글 글꼴을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/download/v1.40/Ys-I-II-Korean-Patch-v1.40.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/tag/v1.40)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/download/v1.50/Ys-I-II-Korean-Patch-v1.50.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/releases/tag/v1.50)
 
-새 판(v1.40)은 게임 폴더를 확인하고 고를 수 있는 설치 창이 추가되었습니다. 번역과 패치 데이터는 v1.3과 같으며, 버전 표기를 v0.00 형식으로 바꿨습니다. v1.3을 이미 설치했다면 다시 설치하지 않아도 됩니다.
+v1.50에서 바뀐 점:
+
+- Steam 도전과제 이름표까지 한글로 바뀌어 달성되지 않을 수 있던 문제를 고쳤습니다(v1.30·v1.40).
+- 작은 글꼴로 나오는 글자(능력치·상태·목록·안내 등 Ys I 113개, Ys II 186개)가 깨지던 문제를 고쳤습니다.
+- 설정 창(config.exe)을 한글로 바꾸고, 바꾼 키 설정을 게임이 읽지 못하던 문제와 Steam 순위표가 열리지 않을 수 있던 문제를 고쳤습니다.
+- 메뉴·도감·지도·이름판과 이야기 글이 들어간 그림 355장(Ys I 142장, Ys II 213장)을 한글로 바꿨습니다.
+- 번역을 처음부터 다시 검사해 오역·말투·표기를 고쳤습니다.
+
+이전 판을 지우지 않고 그 위에 바로 설치하면 됩니다. 제거하면 한글패치를 설치하기 전의 원본으로 돌아갑니다. 새로 바꾼 그림과 문구를 게임의 모든 화면에서 확인하지는 못했습니다. 이상한 글자나 자국이 보이면 화면과 함께 알려 주세요.
 
 ![Ys I 타이틀 화면(메뉴 그림은 원문 영어)](images/ys1_title.jpg)
 ![Ys I 대사 화면](images/ys1_dialog1.jpg)
@@ -34,4 +42,4 @@ Ys I 오프닝·로다 나무, Ys II 오프닝·릴리아 장면의 영문 자�
 
 - 비공식 팬 번역이며 게임 제작사와 무관합니다. 게임은 별도로 구입해야 합니다.
 - 번역 오류와 화면 깨짐은 [Issues](https://github.com/m4k2g1p9-coder/ys-1-2-korean-patch/issues)로 알려 주세요.
-- 글꼴은 SIL Open Font License 1.1 글꼴(나눔고딕, Noto Sans/Serif KR)을 사용하며, 라이선스 문서는 ZIP의 `licenses` 폴더에 있습니다.
+- 글꼴은 SIL Open Font License 1.1 글꼴(나눔고딕, Noto Sans/Serif KR, 고운바탕, 나눔손글씨 붓)을 사용하며, 라이선스 문서는 ZIP의 `licenses` 폴더에 있습니다.
